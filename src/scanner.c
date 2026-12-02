@@ -11,7 +11,7 @@ enum TokenType {
     EXEC_BODY,
 };
 
-void *tree_sitter_COBOL_external_scanner_create() {
+void *tree_sitter_cobol_external_scanner_create() {
     return NULL;
 }
 
@@ -128,7 +128,7 @@ static bool scan_exec_body(TSLexer *lexer) {
     return consumed;
 }
 
-bool tree_sitter_COBOL_external_scanner_scan(void *payload, TSLexer *lexer,
+bool tree_sitter_cobol_external_scanner_scan(void *payload, TSLexer *lexer,
                                             const bool *valid_symbols) {
     if(lexer->lookahead == 0) {
         return false;
@@ -242,12 +242,12 @@ bool tree_sitter_COBOL_external_scanner_scan(void *payload, TSLexer *lexer,
     return false;
 }
 
-unsigned tree_sitter_COBOL_external_scanner_serialize(void *payload, char *buffer) {
+unsigned tree_sitter_cobol_external_scanner_serialize(void *payload, char *buffer) {
     return 0;
 }
 
-void tree_sitter_COBOL_external_scanner_deserialize(void *payload, const char *buffer, unsigned length) {
+void tree_sitter_cobol_external_scanner_deserialize(void *payload, const char *buffer, unsigned length) {
 }
 
-void tree_sitter_COBOL_external_scanner_destroy(void *payload) {
+void tree_sitter_cobol_external_scanner_destroy(void *payload) {
 }
