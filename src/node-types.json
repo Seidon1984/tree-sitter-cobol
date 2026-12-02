@@ -2,497 +2,1487 @@
   {
     "type": "ADVANCING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ADVANCING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "AFTER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AFTER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALPHABETIC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALPHABETIC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALPHABETIC_LOWER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALPHABETIC_LOWER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALPHABETIC_UPPER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALPHABETIC_UPPER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALPHANUMERIC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALPHANUMERIC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALPHANUMERIC_EDITED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALPHANUMERIC_EDITED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ALSO",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALSO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "AND",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AND",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ANY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ANY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ARGUMENT_NUMBER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ARGUMENT_NUMBER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ARGUMENT_VALUE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ARGUMENT_VALUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ASCENDING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ASCENDING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "AUTO",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AUTO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "AUTOMATIC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AUTOMATIC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BACKGROUND_COLOR",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BACKGROUND_COLOR",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BEFORE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BEFORE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BELL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BELL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BINARY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BINARY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BINARY_CHAR",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BINARY_CHAR",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BINARY_C_LONG",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BINARY_C_LONG",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BINARY_DOUBLE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BINARY_DOUBLE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BINARY_LONG",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BINARY_LONG",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BINARY_SHORT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BINARY_SHORT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BLANK_LINE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BLANK_LINE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BLANK_SCREEN",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BLANK_SCREEN",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BLINK",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BLINK",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "BY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CHAINING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CHAINING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CHARACTERS",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CHARACTERS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CLASS_NAME",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CLASS_NAME",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COLUMNS",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COLUMNS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMMAND_LINE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMMAND_LINE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMPUTATIONAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMPUTATIONAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP_1",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP_1",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP_2",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP_2",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP_3",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP_3",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP_4",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP_4",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP_5",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP_5",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "COMP_X",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMP_X",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CONCATENATE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CONCATENATE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CORRESPONDING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CORRESPONDING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CRT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CRT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CURRENT_DATE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CURRENT_DATE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "CYCLE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CYCLE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DATE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DATE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DAY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DAY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DAY_OF_WEEK",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DAY_OF_WEEK",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DEFAULT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DEFAULT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DELIMITED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DELIMITED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DESCENDING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DESCENDING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DISK",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DISK",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DISPLAY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DISPLAY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DOWN",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DOWN",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DUPLICATES",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DUPLICATES",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "DYNAMIC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DYNAMIC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "EBCDIC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EBCDIC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_ACCEPT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_ACCEPT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_ADD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_ADD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_CALL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_CALL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_COMPUTE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_COMPUTE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_DELETE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_DELETE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_DISPLAY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_DISPLAY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_DIVIDE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_DIVIDE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_EVALUATE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_EVALUATE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_IF",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_IF",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_MULTIPLY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_MULTIPLY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_PERFORM",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_PERFORM",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_READ",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_READ",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_RETURN",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_RETURN",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_REWRITE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_REWRITE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_SEARCH",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_SEARCH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_START",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_START",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_STRING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_STRING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_SUBTRACT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_SUBTRACT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_UNSTRING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_UNSTRING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "END_WRITE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_END_WRITE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ENVIRONMENT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ENVIRONMENT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ENVIRONMENT_VALUE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ENVIRONMENT_VALUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "EOL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EOL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "EOS",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EOS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ERASE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ERASE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ESCAPE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ESCAPE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "EXCLUSIVE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EXCLUSIVE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "EXTEND",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EXTEND",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "EXTERNAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EXTERNAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FALSE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FALSE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FILE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FILE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FILE_ID",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FILE_ID",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FILLER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FILLER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FIRST",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FIRST",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FOREGROUND_COLOR",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FOREGROUND_COLOR",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FOREVER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FOREVER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "FULL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FULL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "GLOBAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_GLOBAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "HIGHLIGHT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_HIGHLIGHT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "HIGH_VALUE",
@@ -502,62 +1492,182 @@
   {
     "type": "IGNORE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IGNORE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "INDEX",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INDEX",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "INDEXED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INDEXED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "INITIALIZED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INITIALIZED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "INPUT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INPUT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "I_O",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_I_O",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "KEY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_KEY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LEADING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LEADING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LEFT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LEFT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LENGTH",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LINE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LINE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LINES",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LINES",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LITERAL",
@@ -593,22 +1703,62 @@
   {
     "type": "LOCALE_DT_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LOCALE_DT_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LOCK",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LOCK",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LOWER_CASE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LOWER_CASE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LOWLIGHT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LOWLIGHT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "LOW_VALUE",
@@ -618,172 +1768,512 @@
   {
     "type": "MANUAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_MANUAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "MNEMONIC_NAME",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_MNEMONIC_NAME",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NATIONAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NATIONAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NATIONAL_EDITED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NATIONAL_EDITED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NATIVE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NATIVE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NEGATIVE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NEGATIVE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NEXT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NEXT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NO",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NOT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NOT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NUMERIC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NUMERIC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NUMERIC_EDITED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NUMERIC_EDITED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "NUMVALC_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NUMVALC_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "OFF",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OFF",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "OMITTED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OMITTED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ON",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ON",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ONLY",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ONLY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "OPTIONAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OPTIONAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "OR",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OR",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "OUTPUT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OUTPUT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "OVERLINE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OVERLINE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PACKED_DECIMAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PACKED_DECIMAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PAGE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PAGE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PARAGRAPH",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PARAGRAPH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PERFORM",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PERFORM",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "POINTER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_POINTER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "POSITION",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_POSITION",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "POSITIVE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_POSITIVE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PREVIOUS",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PREVIOUS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PRINTER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PRINTER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PROCEDURE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PROCEDURE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PROCEED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PROCEED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PROGRAM",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PROGRAM",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PROGRAM_POINTER",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PROGRAM_POINTER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "PROMPT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PROMPT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "QUOTE",
@@ -793,132 +2283,392 @@
   {
     "type": "RANDOM",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RANDOM",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "READ",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_READ",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "RECORD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RECORD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REEL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REEL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REFERENCE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REFERENCE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "RELATIVE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RELATIVE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REMOVAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REMOVAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REQUIRED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REQUIRED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REVERSE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REVERSE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REVERSE_VIDEO",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REVERSE_VIDEO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "REWIND",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REWIND",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "RIGHT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RIGHT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ROUNDED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ROUNDED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SCROLL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SCROLL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SECTION",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SECTION",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SEPARATE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SEPARATE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SEQUENTIAL",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SEQUENTIAL",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SIGNED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SIGNED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SIGNED_INT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SIGNED_INT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SIGNED_LONG",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SIGNED_LONG",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SIGNED_SHORT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SIGNED_SHORT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SIZE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SIZE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SORT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SORT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SORT_MERGE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SORT_MERGE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SOURCE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SOURCE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SPACE",
@@ -928,32 +2678,92 @@
   {
     "type": "STANDARD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_STANDARD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "STANDARD_1",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_STANDARD_1",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "STANDARD_2",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_STANDARD_2",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SUBSTITUTE_CASE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SUBSTITUTE_CASE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SUBSTITUTE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SUBSTITUTE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "SUPPRESS",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SUPPRESS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "THRU",
@@ -963,12 +2773,32 @@
   {
     "type": "TIME",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_TIME",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "TO",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "TOK_NULL",
@@ -978,92 +2808,272 @@
   {
     "type": "TRAILING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_TRAILING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "TRIM_FUNCTION",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_TRIM_FUNCTION",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "TRUE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_TRUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UNDERLINE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UNDERLINE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UNIT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UNIT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UNSIGNED",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UNSIGNED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UNSIGNED_INT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UNSIGNED_INT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UNSIGNED_LONG",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UNSIGNED_LONG",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UNSIGNED_SHORT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UNSIGNED_SHORT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UP",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UP",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UPDATE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UPDATE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UPON",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UPON",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "UPPER_CASE_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_UPPER_CASE_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "USING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_USING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "VALUE",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_VALUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "VARYING",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_VARYING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "WAIT",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_WAIT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "WHEN_COMPILED_FUNC",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_WHEN_COMPILED_FUNC",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "WORD",
@@ -1073,17 +3083,47 @@
   {
     "type": "WORDS",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_WORDS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "YYYYDDD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_YYYYDDD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "YYYYMMDD",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_YYYYMMDD",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "ZERO",
@@ -1183,6 +3223,14 @@
           "named": true
         },
         {
+          "type": "kw_ACCEPT",
+          "named": true
+        },
+        {
+          "type": "kw_FROM",
+          "named": true
+        },
+        {
           "type": "qualified_word",
           "named": true
         },
@@ -1206,7 +3254,7 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -1219,6 +3267,18 @@
         },
         {
           "type": "SEQUENTIAL",
+          "named": true
+        },
+        {
+          "type": "kw_ACCESS",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_MODE",
           "named": true
         }
       ]
@@ -1290,6 +3350,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
             "named": true
           },
           {
@@ -1411,6 +3475,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -1519,6 +3587,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -1619,6 +3707,30 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
+            "type": "kw_TO",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -1654,11 +3766,23 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "CORRESPONDING",
+          "named": true
+        },
+        {
+          "type": "kw_ADD",
+          "named": true
+        },
+        {
+          "type": "kw_GIVING",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
           "named": true
         }
       ]
@@ -1667,7 +3791,25 @@
   {
     "type": "all_to_value",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALL",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        },
+        {
+          "type": "kw_VALUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "allocate_statement",
@@ -1687,6 +3829,18 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_RETURNING",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -1717,11 +3871,15 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "CHARACTERS",
+          "named": true
+        },
+        {
+          "type": "kw_ALLOCATE",
           "named": true
         }
       ]
@@ -1810,6 +3968,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALPHABET",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -1991,6 +4163,10 @@
         {
           "type": "alter_option",
           "named": true
+        },
+        {
+          "type": "kw_ALTER",
+          "named": true
         }
       ]
     }
@@ -2019,12 +4195,48 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ALTERNATE",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "any_length_clause",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ANY",
+          "named": true
+        },
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "apply_clause",
@@ -2126,6 +4338,52 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_APPLY",
+          "named": true
+        },
+        {
+          "type": "kw_CLOSE_NOFEED",
+          "named": true
+        },
+        {
+          "type": "kw_COMMITMENT_CONTROL",
+          "named": true
+        },
+        {
+          "type": "kw_CORE_INDEX",
+          "named": true
+        },
+        {
+          "type": "kw_CYL_OVERFLOW",
+          "named": true
+        },
+        {
+          "type": "kw_FORMS_OVERLAY",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        },
+        {
+          "type": "kw_TRACKS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -2181,6 +4439,26 @@
           "named": true
         },
         {
+          "type": "kw_ADDRESS",
+          "named": true
+        },
+        {
+          "type": "kw_ENTRY",
+          "named": true
+        },
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM",
+          "named": true
+        },
+        {
           "type": "linage_counter",
           "named": true
         },
@@ -2220,11 +4498,15 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_AS",
           "named": true
         },
         {
@@ -2306,12 +4588,40 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ASSIGN",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "at_end",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_END",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "at_line_column",
@@ -2390,10 +4700,14 @@
     },
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "column_number",
+          "named": true
+        },
+        {
+          "type": "kw_AT",
           "named": true
         },
         {
@@ -2417,17 +4731,51 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AUTHOR",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "based_clause",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BASED",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "blank_clause",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BLANK",
+          "named": true
+        },
+        {
+          "type": "kw_WHEN",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "block_contains_clause",
@@ -2450,25 +4798,93 @@
           {
             "type": "integer",
             "named": true
+          },
+          {
+            "type": "kw_TO",
+            "named": true
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BLOCK",
+          "named": true
+        },
+        {
+          "type": "kw_CHARACTERS",
+          "named": true
+        },
+        {
+          "type": "kw_CONTAINS",
+          "named": true
+        },
+        {
+          "type": "kw_RECORDS",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "by_content",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_CONTENT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "by_reference",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_REFERENCE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "by_value",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_VALUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "call_param_arg",
@@ -2531,6 +4947,26 @@
           "named": true
         },
         {
+          "type": "kw_ADDRESS",
+          "named": true
+        },
+        {
+          "type": "kw_ENTRY",
+          "named": true
+        },
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM",
+          "named": true
+        },
+        {
           "type": "linage_counter",
           "named": true
         },
@@ -2586,8 +5022,8 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "by_content",
@@ -2599,6 +5035,10 @@
         },
         {
           "type": "by_value",
+          "named": true
+        },
+        {
+          "type": "kw_OMITTED",
           "named": true
         }
       ]
@@ -2612,6 +5052,10 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "kw_RETURNING",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -2636,6 +5080,10 @@
           },
           {
             "type": "call_param_omitted",
+            "named": true
+          },
+          {
+            "type": "kw_USING",
             "named": true
           }
         ]
@@ -2682,6 +5130,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CALL",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -2701,7 +5159,7 @@
     },
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "ALL",
@@ -2737,6 +5195,10 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_CANCEL",
           "named": true
         },
         {
@@ -2853,6 +5315,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CLASS",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -2912,6 +5388,14 @@
         {
           "type": "UNIT",
           "named": true
+        },
+        {
+          "type": "kw_FOR",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
         }
       ]
     }
@@ -2926,6 +5410,10 @@
       "types": [
         {
           "type": "close_arg",
+          "named": true
+        },
+        {
+          "type": "kw_CLOSE",
           "named": true
         }
       ]
@@ -2945,6 +5433,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CODE_SET",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -2952,11 +5454,23 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "WORD",
+          "named": true
+        },
+        {
+          "type": "kw_COLLATING",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SEQUENCE",
           "named": true
         }
       ]
@@ -3134,6 +5648,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COLUMN",
+          "named": true
+        },
+        {
+          "type": "kw_POSITION",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -3160,6 +5688,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMPUTE",
+          "named": true
+        },
+        {
+          "type": "kw_EQUAL",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -3168,8 +5710,16 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
+        {
+          "type": "kw_CONFIGURATION",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
+          "named": true
+        },
         {
           "type": "object_computer_paragraph",
           "named": true
@@ -3198,6 +5748,14 @@
         "required": false,
         "types": [
           {
+            "type": "kw_BYTE_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -3218,6 +5776,10 @@
           {
             "type": "GLOBAL",
             "named": true
+          },
+          {
+            "type": "kw_IS",
+            "named": true
           }
         ]
       },
@@ -3225,6 +5787,14 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "kw_LEADING",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -3291,6 +5861,14 @@
           "named": true
         },
         {
+          "type": "kw_AS",
+          "named": true
+        },
+        {
+          "type": "kw_CONSTANT",
+          "named": true
+        },
+        {
           "type": "level_number",
           "named": true
         },
@@ -3316,7 +5894,17 @@
   {
     "type": "continue_statement",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CONTINUE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "copy_statement",
@@ -3345,6 +5933,14 @@
             "named": true
           },
           {
+            "type": "kw_IN",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "string",
             "named": true
           }
@@ -3362,9 +5958,13 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
+        {
+          "type": "kw_COPY",
+          "named": true
+        },
         {
           "type": "replacing_clause",
           "named": true
@@ -3377,9 +5977,21 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_CRT",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_STATUS",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -3392,11 +6004,23 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_CURRENCY",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SIGN",
           "named": true
         },
         {
@@ -3423,9 +6047,17 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_CURSOR",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -3542,10 +6174,18 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "file_section",
+          "named": true
+        },
+        {
+          "type": "kw_DATA",
+          "named": true
+        },
+        {
+          "type": "kw_DIVISION",
           "named": true
         },
         {
@@ -3580,6 +6220,26 @@
       "required": true,
       "types": [
         {
+          "type": "kw_ARE",
+          "named": true
+        },
+        {
+          "type": "kw_DATA",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
+        {
+          "type": "kw_RECORDS",
+          "named": true
+        },
+        {
           "type": "qualified_word",
           "named": true
         }
@@ -3600,6 +6260,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DATE_COMPILED",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -3616,12 +6286,40 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DATE_WRITTEN",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "decimal_point_clause",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMMA",
+          "named": true
+        },
+        {
+          "type": "kw_DECIMAL_POINT",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "delete_statement",
@@ -3637,6 +6335,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DELETE",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
+        {
+          "type": "kw_RECORDS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -3720,6 +6436,10 @@
           "named": true
         },
         {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
           "type": "number",
           "named": true
         },
@@ -3748,7 +6468,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "ALL",
@@ -3808,6 +6528,46 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_ADDRESS",
+          "named": true
+        },
+        {
+          "type": "kw_DISPLAY",
+          "named": true
+        },
+        {
+          "type": "kw_ENTRY",
+          "named": true
+        },
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM",
+          "named": true
+        },
+        {
+          "type": "kw_UPON_ARGUMENT_NUMBER",
+          "named": true
+        },
+        {
+          "type": "kw_UPON_COMMAND_LINE",
+          "named": true
+        },
+        {
+          "type": "kw_UPON_ENVIRONMENT_NAME",
+          "named": true
+        },
+        {
+          "type": "kw_UPON_ENVIRONMENT_VALUE",
           "named": true
         },
         {
@@ -3915,6 +6675,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
             "named": true
           },
           {
@@ -4036,6 +6800,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -4144,6 +6912,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -4240,6 +7028,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -4332,6 +7140,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -4365,12 +7193,48 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_DIVIDE",
+          "named": true
+        },
+        {
+          "type": "kw_GIVING",
+          "named": true
+        },
+        {
+          "type": "kw_INTO",
+          "named": true
+        },
+        {
+          "type": "kw_REMAINDER",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "else_header",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ELSE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "else_if_header",
@@ -4386,18 +7250,21 @@
           }
         ]
       }
-    }
-  },
-  {
-    "type": "end_function",
-    "named": true,
-    "fields": {},
+    },
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
-          "type": "program_name",
+          "type": "kw_ELSE",
+          "named": true
+        },
+        {
+          "type": "kw_IF",
+          "named": true
+        },
+        {
+          "type": "kw_THEN",
           "named": true
         }
       ]
@@ -4408,9 +7275,13 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_END_PROGRAM",
+          "named": true
+        },
         {
           "type": "program_name",
           "named": true
@@ -4421,7 +7292,17 @@
   {
     "type": "entry_name",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_FILLER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "environment_division",
@@ -4429,7 +7310,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "configuration_section",
@@ -4438,6 +7319,14 @@
         {
           "type": "input_output_section",
           "named": true
+        },
+        {
+          "type": "kw_DIVISION",
+          "named": true
+        },
+        {
+          "type": "kw_ENVIRONMENT",
+          "named": true
         }
       ]
     }
@@ -4445,12 +7334,44 @@
   {
     "type": "eop",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_END_OF_PAGE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "eq",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_EQUAL",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "evaluate_header",
@@ -4462,6 +7383,14 @@
       "types": [
         {
           "type": "evaluate_subject",
+          "named": true
+        },
+        {
+          "type": "kw_ALSO",
+          "named": true
+        },
+        {
+          "type": "kw_EVALUATE",
           "named": true
         }
       ]
@@ -4495,11 +7424,42 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
+          "type": "kw_EVENT_STATUS",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
           "type": "qualified_word",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "exec_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "exec_body",
+          "named": true
+        },
+        {
+          "type": "exec_end",
+          "named": true
+        },
+        {
+          "type": "exec_start",
           "named": true
         }
       ]
@@ -4511,7 +7471,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "CYCLE",
@@ -4531,6 +7491,10 @@
         },
         {
           "type": "SECTION",
+          "named": true
+        },
+        {
+          "type": "kw_EXIT",
           "named": true
         }
       ]
@@ -4737,6 +7701,30 @@
           "named": true
         },
         {
+          "type": "kw_ADDRESS",
+          "named": true
+        },
+        {
+          "type": "kw_ENTRY",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM",
+          "named": true
+        },
+        {
           "type": "le",
           "named": true
         },
@@ -4800,6 +7788,14 @@
           "named": true
         },
         {
+          "type": "kw_AS",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
           "type": "n_string",
           "named": true
         },
@@ -4846,7 +7842,7 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -4871,6 +7867,10 @@
         },
         {
           "type": "error",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
           "named": true
         },
         {
@@ -4925,7 +7925,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "file_description",
@@ -4937,6 +7937,14 @@
         },
         {
           "type": "file_type",
+          "named": true
+        },
+        {
+          "type": "kw_FILE",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
           "named": true
         },
         {
@@ -4984,6 +7992,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_STATUS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -5059,6 +8081,10 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
           "named": true
         },
         {
@@ -5170,6 +8196,10 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
           "named": true
         },
         {
@@ -5340,6 +8370,22 @@
           "named": true
         },
         {
+          "type": "kw_FUNCTION",
+          "named": true
+        },
+        {
+          "type": "kw_LEADING",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_TRAILING",
+          "named": true
+        },
+        {
           "type": "linage_counter",
           "named": true
         },
@@ -5395,7 +8441,46 @@
     }
   },
   {
-    "type": "function_division",
+    "type": "ge",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_EQUAL",
+          "named": true
+        },
+        {
+          "type": "kw_GREATER",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_OR",
+          "named": true
+        },
+        {
+          "type": "kw_THAN",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "global_clause",
     "named": true,
     "fields": {},
     "children": {
@@ -5403,31 +8488,11 @@
       "required": true,
       "types": [
         {
-          "type": "as_literal",
+          "type": "GLOBAL",
           "named": true
         },
         {
-          "type": "program_name",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "ge",
-    "named": true,
-    "fields": {}
-  },
-  {
-    "type": "global_clause",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": false,
-      "required": true,
-      "types": [
-        {
-          "type": "GLOBAL",
+          "type": "kw_IS",
           "named": true
         }
       ]
@@ -5436,7 +8501,17 @@
   {
     "type": "goback_statement",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_GOBACK",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "goto_statement",
@@ -5446,6 +8521,14 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "kw_DEPENDING",
+            "named": true
+          },
+          {
+            "type": "kw_ON",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -5470,12 +8553,48 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_GO",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "gt",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_GREATER",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_THAN",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "h_string",
@@ -5545,7 +8664,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "as_literal",
@@ -5576,6 +8695,18 @@
           "named": true
         },
         {
+          "type": "kw_DIVISION",
+          "named": true
+        },
+        {
+          "type": "kw_IDENTIFICATION",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM_ID",
+          "named": true
+        },
+        {
           "type": "program_name",
           "named": true
         },
@@ -5600,6 +8731,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IF",
+          "named": true
+        },
+        {
+          "type": "kw_THEN",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -5607,7 +8752,7 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -5636,6 +8781,14 @@
         },
         {
           "type": "NUMERIC_EDITED",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        },
+        {
+          "type": "kw_VALUE",
           "named": true
         }
       ]
@@ -5691,6 +8844,26 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
             "named": true
           },
           {
@@ -5761,6 +8934,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_DATA",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -5784,6 +8971,10 @@
           {
             "type": "FILLER",
             "named": true
+          },
+          {
+            "type": "kw_WITH",
+            "named": true
           }
         ]
       },
@@ -5793,6 +8984,10 @@
         "types": [
           {
             "type": "initialize_replacing_item",
+            "named": true
+          },
+          {
+            "type": "kw_REPLACING",
             "named": true
           }
         ]
@@ -5816,6 +9011,14 @@
         "required": true,
         "types": [
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -5829,6 +9032,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INITIALIZE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -5837,10 +9050,26 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "i_o_control",
+          "named": true
+        },
+        {
+          "type": "kw_FILE_CONTROL",
+          "named": true
+        },
+        {
+          "type": "kw_INPUT_OUTPUT",
+          "named": true
+        },
+        {
+          "type": "kw_I_O_CONTROL",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
           "named": true
         },
         {
@@ -6008,6 +9237,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CONVERTING",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6063,6 +9306,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -6108,6 +9371,10 @@
         {
           "type": "BEFORE",
           "named": true
+        },
+        {
+          "type": "kw_INITIAL",
+          "named": true
         }
       ]
     }
@@ -6120,6 +9387,10 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_REPLACING",
+          "named": true
+        },
         {
           "type": "replacing_item",
           "named": true
@@ -6225,6 +9496,10 @@
         {
           "type": "inspect_tallying",
           "named": true
+        },
+        {
+          "type": "kw_INSPECT",
+          "named": true
         }
       ]
     }
@@ -6249,6 +9524,10 @@
         "types": [
           {
             "type": "inspect_region",
+            "named": true
+          },
+          {
+            "type": "kw_CHARACTERS",
             "named": true
           }
         ]
@@ -6291,6 +9570,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_FOR",
             "named": true
           },
           {
@@ -6417,6 +9700,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_TALLYING",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6433,12 +9726,36 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INSTALLATION",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "invalid_key",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INVALID",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "is_class",
@@ -6503,6 +9820,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -6541,12 +9878,40 @@
   {
     "type": "is_common",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_COMMON",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "is_initial",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INITIAL",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "is_not_class",
@@ -6611,6 +9976,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -6644,6 +10029,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NOT",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6651,11 +10046,19 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "RIGHT",
+          "named": true
+        },
+        {
+          "type": "kw_JUST",
+          "named": true
+        },
+        {
+          "type": "kw_JUSTIFIED",
           "named": true
         }
       ]
@@ -6671,6 +10074,14 @@
       "types": [
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_IN",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
           "named": true
         },
         {
@@ -6701,7 +10112,7 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -6711,6 +10122,26 @@
         {
           "type": "STANDARD",
           "named": true
+        },
+        {
+          "type": "kw_ARE",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LABEL",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
+        {
+          "type": "kw_RECORDS",
+          "named": true
         }
       ]
     }
@@ -6718,7 +10149,41 @@
   {
     "type": "le",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_EQUAL",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LESS",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_OR",
+          "named": true
+        },
+        {
+          "type": "kw_THAN",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "linage_bottom",
@@ -6754,6 +10219,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_BOTTOM",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6800,12 +10279,48 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LINAGE",
+          "named": true
+        },
+        {
+          "type": "kw_LINES",
+          "named": true
+        }
+      ]
     }
   },
   {
     "type": "linage_counter",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IN",
+          "named": true
+        },
+        {
+          "type": "kw_LINAGE_COUNTER",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "linage_footing",
@@ -6841,6 +10356,28 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_FOOTING",
+          "named": true
+        },
+        {
+          "type": "kw_LINES",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6900,6 +10437,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_LINES",
+          "named": true
+        },
+        {
+          "type": "kw_TOP",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6908,7 +10463,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "ALL",
@@ -6944,6 +10499,10 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_LINE",
           "named": true
         },
         {
@@ -7001,9 +10560,17 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_LINKAGE",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
+          "named": true
+        },
         {
           "type": "record_description_list",
           "named": true
@@ -7016,9 +10583,17 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_LOCAL_STORAGE",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
+          "named": true
+        },
         {
           "type": "record_description_list",
           "named": true
@@ -7039,6 +10614,14 @@
           "named": true
         },
         {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LOCALE",
+          "named": true
+        },
+        {
           "type": "qualified_word",
           "named": true
         }
@@ -7050,11 +10633,15 @@
     "named": true,
     "fields": {
       "lock_with": {
-        "multiple": false,
+        "multiple": true,
         "required": false,
         "types": [
           {
             "type": "RECORD",
+            "named": true
+          },
+          {
+            "type": "kw_WITH",
             "named": true
           }
         ]
@@ -7084,9 +10671,21 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LOCK",
+          "named": true
+        },
+        {
+          "type": "kw_MODE",
+          "named": true
+        },
         {
           "type": "lock_mode",
           "named": true
@@ -7097,7 +10696,29 @@
   {
     "type": "lt",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_LESS",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_THAN",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "merge_statement",
@@ -7107,6 +10728,18 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "kw_COLLATING",
+            "named": true
+          },
+          {
+            "type": "kw_IS",
+            "named": true
+          },
+          {
+            "type": "kw_SEQUENCE",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -7119,6 +10752,18 @@
         "types": [
           {
             "type": "DUPLICATES",
+            "named": true
+          },
+          {
+            "type": "kw_IN",
+            "named": true
+          },
+          {
+            "type": "kw_ORDER",
+            "named": true
+          },
+          {
+            "type": "kw_WITH",
             "named": true
           }
         ]
@@ -7171,6 +10816,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_MERGE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -7253,6 +10908,30 @@
       "required": false,
       "types": [
         {
+          "type": "kw_ARGUMENT_NUMBER",
+          "named": true
+        },
+        {
+          "type": "kw_ARGUMENT_VALUE",
+          "named": true
+        },
+        {
+          "type": "kw_CRT",
+          "named": true
+        },
+        {
+          "type": "kw_ENVIRONMENT_NAME",
+          "named": true
+        },
+        {
+          "type": "kw_ENVIRONMENT_VALUE",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
           "type": "special_name_mnemonic_on_off",
           "named": true
         }
@@ -7267,6 +10946,14 @@
         "multiple": true,
         "required": true,
         "types": [
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -7330,6 +11017,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -7363,6 +11070,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_CORRESPONDING",
+          "named": true
+        },
+        {
+          "type": "kw_MOVE",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -7431,6 +11156,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
             "named": true
           },
           {
@@ -7552,6 +11281,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -7646,6 +11379,22 @@
       "required": true,
       "types": [
         {
+          "type": "kw_CONTAINS",
+          "named": true
+        },
+        {
+          "type": "kw_FILE",
+          "named": true
+        },
+        {
+          "type": "kw_MULTIPLE",
+          "named": true
+        },
+        {
+          "type": "kw_TAPE",
+          "named": true
+        },
+        {
           "type": "multiple_file",
           "named": true
         }
@@ -7712,6 +11461,26 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
             "named": true
           },
           {
@@ -7801,6 +11570,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -7834,6 +11623,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_GIVING",
+          "named": true
+        },
+        {
+          "type": "kw_MULTIPLY",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -7844,7 +11651,21 @@
   {
     "type": "ne",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "negative_exp",
@@ -7915,6 +11736,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -7973,16 +11798,42 @@
   {
     "type": "next_sentence_statement",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NEXT",
+          "named": true
+        },
+        {
+          "type": "kw_SENTENCE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "nominal_key_clause",
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        },
+        {
+          "type": "kw_NOMINAL",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -7993,32 +11844,144 @@
   {
     "type": "not_at_end",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_END",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "not_eop",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_AT",
+          "named": true
+        },
+        {
+          "type": "kw_END_OF_PAGE",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "not_invalid_key",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_INVALID",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "not_on_exception",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EXCEPTION",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "not_on_overflow",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        },
+        {
+          "type": "kw_OVERFLOW",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "not_on_size_error",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ERROR",
+          "named": true
+        },
+        {
+          "type": "kw_NOT",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "number",
@@ -8058,6 +12021,18 @@
         {
           "type": "integer",
           "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_MEMORY",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
+          "named": true
         }
       ]
     }
@@ -8068,10 +12043,14 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "WORD",
+          "named": true
+        },
+        {
+          "type": "kw_OBJECT_COMPUTER",
           "named": true
         },
         {
@@ -8094,11 +12073,19 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "integer",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SEGMENT_LIMIT",
           "named": true
         }
       ]
@@ -8109,9 +12096,25 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_COLLATING",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM",
+          "named": true
+        },
+        {
+          "type": "kw_SEQUENCE",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -8127,6 +12130,14 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "kw_DEPENDING",
+            "named": true
+          },
+          {
+            "type": "kw_ON",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -8160,9 +12171,27 @@
           {
             "type": "integer",
             "named": true
+          },
+          {
+            "type": "kw_TO",
+            "named": true
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_OCCURS",
+          "named": true
+        },
+        {
+          "type": "kw_TIMES",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -8175,6 +12204,14 @@
       "types": [
         {
           "type": "WORD",
+          "named": true
+        },
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_INDEXED",
           "named": true
         }
       ]
@@ -8196,7 +12233,7 @@
       }
     },
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -8205,6 +12242,14 @@
         },
         {
           "type": "DESCENDING",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
           "named": true
         }
       ]
@@ -8232,17 +12277,63 @@
   {
     "type": "on_exception",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_EXCEPTION",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "on_overflow",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ON",
+          "named": true
+        },
+        {
+          "type": "kw_OVERFLOW",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "on_size_error",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ERROR",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "open_arg",
@@ -8295,6 +12386,10 @@
           {
             "type": "REWIND",
             "named": true
+          },
+          {
+            "type": "kw_WITH",
+            "named": true
           }
         ]
       },
@@ -8317,6 +12412,18 @@
           {
             "type": "READ",
             "named": true
+          },
+          {
+            "type": "kw_OTHER",
+            "named": true
+          },
+          {
+            "type": "kw_SHARING",
+            "named": true
+          },
+          {
+            "type": "kw_WITH",
+            "named": true
           }
         ]
       }
@@ -8330,6 +12437,10 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_OPEN",
+          "named": true
+        },
         {
           "type": "open_arg",
           "named": true
@@ -8360,6 +12471,18 @@
         {
           "type": "SEQUENTIAL",
           "named": true
+        },
+        {
+          "type": "kw_BINARY",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_ORGANIZATION",
+          "named": true
         }
       ]
     }
@@ -8369,11 +12492,23 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_CHARACTER",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_PADDING",
           "named": true
         },
         {
@@ -8486,6 +12621,10 @@
         "required": false,
         "types": [
           {
+            "type": "kw_AFTER",
+            "named": true
+          },
+          {
             "type": "perform_varying",
             "named": true
           }
@@ -8494,10 +12633,22 @@
     },
     "children": {
       "multiple": false,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "FOREVER",
+          "named": true
+        },
+        {
+          "type": "kw_TIMES",
+          "named": true
+        },
+        {
+          "type": "kw_UNTIL",
+          "named": true
+        },
+        {
+          "type": "kw_VARYING",
           "named": true
         }
       ]
@@ -8546,6 +12697,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PERFORM",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -8562,6 +12723,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_PERFORM",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -8569,7 +12740,7 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -8578,6 +12749,14 @@
         },
         {
           "type": "BEFORE",
+          "named": true
+        },
+        {
+          "type": "kw_TEST",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
           "named": true
         }
       ]
@@ -8633,6 +12812,26 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
             "named": true
           },
           {
@@ -8718,6 +12917,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -8767,6 +12986,18 @@
       "required": true,
       "types": [
         {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_FROM",
+          "named": true
+        },
+        {
+          "type": "kw_UNTIL",
+          "named": true
+        },
+        {
           "type": "qualified_word",
           "named": true
         },
@@ -8796,9 +13027,21 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_PIC",
+          "named": true
+        },
+        {
+          "type": "kw_PICTURE",
+          "named": true
+        },
         {
           "type": "picture_9",
           "named": true
@@ -8888,6 +13131,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
             "named": true
           },
           {
@@ -9015,6 +13262,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -9133,6 +13384,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -9194,7 +13449,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "END_ACCEPT",
@@ -9345,6 +13600,10 @@
           "named": true
         },
         {
+          "type": "exec_statement",
+          "named": true
+        },
+        {
           "type": "exit_statement",
           "named": true
         },
@@ -9370,6 +13629,14 @@
         },
         {
           "type": "invalid_key",
+          "named": true
+        },
+        {
+          "type": "kw_DECLARATIVES",
+          "named": true
+        },
+        {
+          "type": "kw_END",
           "named": true
         },
         {
@@ -9521,7 +13788,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "END_ACCEPT",
@@ -9672,6 +13939,10 @@
           "named": true
         },
         {
+          "type": "exec_statement",
+          "named": true
+        },
+        {
           "type": "exit_statement",
           "named": true
         },
@@ -9697,6 +13968,14 @@
         },
         {
           "type": "invalid_key",
+          "named": true
+        },
+        {
+          "type": "kw_DIVISION",
+          "named": true
+        },
+        {
+          "type": "kw_PROCEDURE",
           "named": true
         },
         {
@@ -9880,14 +14159,24 @@
   {
     "type": "procedure_returning",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RETURNING",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "procedure_type",
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -9896,6 +14185,10 @@
         },
         {
           "type": "VALUE",
+          "named": true
+        },
+        {
+          "type": "kw_BY",
           "named": true
         }
       ]
@@ -9997,6 +14290,14 @@
         {
           "type": "WORD",
           "named": true
+        },
+        {
+          "type": "kw_IN",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
         }
       ]
     }
@@ -10034,6 +14335,10 @@
         "required": false,
         "types": [
           {
+            "type": "kw_INTO",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -10052,6 +14357,14 @@
         "required": false,
         "types": [
           {
+            "type": "kw_IS",
+            "named": true
+          },
+          {
+            "type": "kw_KEY",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -10067,9 +14380,17 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
+        {
+          "type": "kw_READ",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
         {
           "type": "with_lock",
           "named": true
@@ -10086,6 +14407,14 @@
         "required": false,
         "types": [
           {
+            "type": "kw_DEPENDING",
+            "named": true
+          },
+          {
+            "type": "kw_ON",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           }
@@ -10097,6 +14426,10 @@
         "types": [
           {
             "type": "integer",
+            "named": true
+          },
+          {
+            "type": "kw_FROM",
             "named": true
           }
         ]
@@ -10118,16 +14451,44 @@
           {
             "type": "integer",
             "named": true
+          },
+          {
+            "type": "kw_TO",
+            "named": true
           }
         ]
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "VARYING",
+          "named": true
+        },
+        {
+          "type": "kw_CHARACTERS",
+          "named": true
+        },
+        {
+          "type": "kw_CONTAINS",
+          "named": true
+        },
+        {
+          "type": "kw_IN",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
           "named": true
         }
       ]
@@ -10136,7 +14497,29 @@
   {
     "type": "record_delimiter_clause",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DELIMITER",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
+        {
+          "type": "kw_STANDARD_1",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "record_description_list",
@@ -10168,6 +14551,10 @@
           {
             "type": "SOURCE",
             "named": true
+          },
+          {
+            "type": "kw_IS",
+            "named": true
           }
         ]
       },
@@ -10191,6 +14578,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        },
+        {
+          "type": "kw_RECORD",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10207,6 +14612,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_MODE",
+          "named": true
+        },
+        {
+          "type": "kw_RECORDING",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10217,6 +14640,10 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_REDEFINES",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -10289,6 +14716,10 @@
           "named": true
         },
         {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
           "type": "linage_counter",
           "named": true
         },
@@ -10348,9 +14779,21 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        },
+        {
+          "type": "kw_RELATIVE",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -10407,6 +14850,10 @@
             "named": true
           },
           {
+            "type": "kw_FROM",
+            "named": true
+          },
+          {
             "type": "n_string",
             "named": true
           },
@@ -10446,6 +14893,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RELEASE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10456,6 +14913,10 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_RENAMES",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -10509,6 +14970,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10557,6 +15028,14 @@
           },
           {
             "type": "inspect_region",
+            "named": true
+          },
+          {
+            "type": "kw_BY",
+            "named": true
+          },
+          {
+            "type": "kw_CHARACTERS",
             "named": true
           },
           {
@@ -10775,6 +15254,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10791,6 +15280,28 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ARE",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_REPORT",
+          "named": true
+        },
+        {
+          "type": "kw_REPORTS",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10808,6 +15319,14 @@
         {
           "type": "LITERAL",
           "named": true
+        },
+        {
+          "type": "kw_FUNCTION",
+          "named": true
+        },
+        {
+          "type": "kw_INTRINSIC",
+          "named": true
         }
       ]
     }
@@ -10818,8 +15337,12 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
+        {
+          "type": "kw_REPOSITORY",
+          "named": true
+        },
         {
           "type": "repository_name",
           "named": true
@@ -10832,7 +15355,7 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -10841,6 +15364,18 @@
         },
         {
           "type": "integer",
+          "named": true
+        },
+        {
+          "type": "kw_AREA",
+          "named": true
+        },
+        {
+          "type": "kw_AREAS",
+          "named": true
+        },
+        {
+          "type": "kw_RESERVE",
           "named": true
         }
       ]
@@ -10865,6 +15400,10 @@
         "required": false,
         "types": [
           {
+            "type": "kw_INTO",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -10878,6 +15417,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RECORD",
+          "named": true
+        },
+        {
+          "type": "kw_RETURN",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -10926,6 +15479,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_FROM",
             "named": true
           },
           {
@@ -10982,6 +15539,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_REWRITE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11016,6 +15583,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AREA",
+          "named": true
+        },
+        {
+          "type": "kw_FOR",
+          "named": true
+        },
+        {
+          "type": "kw_SAME",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11023,9 +15608,21 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_CONTROL",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SCREEN",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -11043,6 +15640,10 @@
       "types": [
         {
           "type": "ZERO",
+          "named": true
+        },
+        {
+          "type": "kw_BY",
           "named": true
         },
         {
@@ -11114,6 +15715,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SEARCH",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11132,11 +15743,15 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
           "named": true
         },
         {
@@ -11172,6 +15787,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SECURITY",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11201,7 +15826,7 @@
     },
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "access_mode_clause",
@@ -11225,6 +15850,10 @@
         },
         {
           "type": "file_status_clause",
+          "named": true
+        },
+        {
+          "type": "kw_SELECT",
           "named": true
         },
         {
@@ -11410,6 +16039,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ENVIRONMENT",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11420,6 +16063,10 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_SET",
+          "named": true
+        },
         {
           "type": "set_environment",
           "named": true
@@ -11451,6 +16098,14 @@
         "multiple": true,
         "required": true,
         "types": [
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
           {
             "type": "qualified_word",
             "named": true
@@ -11511,6 +16166,26 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
             "named": true
           },
           {
@@ -11585,6 +16260,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ENTRY",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11603,7 +16292,7 @@
       }
     },
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -11612,6 +16301,10 @@
         },
         {
           "type": "ON",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
           "named": true
         }
       ]
@@ -11626,6 +16319,14 @@
         "required": true,
         "types": [
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -11639,6 +16340,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_FALSE",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        },
+        {
+          "type": "kw_TRUE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11694,6 +16413,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -11732,6 +16471,14 @@
         "required": true,
         "types": [
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           },
@@ -11747,7 +16494,7 @@
       }
     },
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
@@ -11756,6 +16503,10 @@
         },
         {
           "type": "UP",
+          "named": true
+        },
+        {
+          "type": "kw_BY",
           "named": true
         }
       ]
@@ -11784,6 +16535,18 @@
         {
           "type": "READ",
           "named": true
+        },
+        {
+          "type": "kw_OTHER",
+          "named": true
+        },
+        {
+          "type": "kw_SHARING",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
         }
       ]
     }
@@ -11806,6 +16569,18 @@
         },
         {
           "type": "TRAILING",
+          "named": true
+        },
+        {
+          "type": "kw_CHARACTER",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SIGN",
           "named": true
         }
       ]
@@ -11838,6 +16613,10 @@
         {
           "type": "integer",
           "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
         }
       ]
     }
@@ -11847,11 +16626,19 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "integer",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
           "named": true
         }
       ]
@@ -11860,21 +16647,69 @@
   {
     "type": "size_is_auto",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_AUTO",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "size_is_default",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DEFAULT",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "sort_input_procedure",
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_INPUT",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_PROCEDURE",
+          "named": true
+        },
         {
           "type": "perform_procedure",
           "named": true
@@ -11892,6 +16727,10 @@
       "types": [
         {
           "type": "WORD",
+          "named": true
+        },
+        {
+          "type": "kw_USING",
           "named": true
         }
       ]
@@ -11925,6 +16764,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_KEY",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -11938,6 +16795,10 @@
         {
           "type": "WORD",
           "named": true
+        },
+        {
+          "type": "kw_GIVING",
+          "named": true
         }
       ]
     }
@@ -11947,9 +16808,21 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_OUTPUT",
+          "named": true
+        },
+        {
+          "type": "kw_PROCEDURE",
+          "named": true
+        },
         {
           "type": "perform_procedure",
           "named": true
@@ -11966,6 +16839,18 @@
         "required": false,
         "types": [
           {
+            "type": "kw_COLLATING",
+            "named": true
+          },
+          {
+            "type": "kw_IS",
+            "named": true
+          },
+          {
+            "type": "kw_SEQUENCE",
+            "named": true
+          },
+          {
             "type": "qualified_word",
             "named": true
           }
@@ -11977,6 +16862,18 @@
         "types": [
           {
             "type": "DUPLICATES",
+            "named": true
+          },
+          {
+            "type": "kw_IN",
+            "named": true
+          },
+          {
+            "type": "kw_ORDER",
+            "named": true
+          },
+          {
+            "type": "kw_WITH",
             "named": true
           }
         ]
@@ -12029,6 +16926,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_SORT",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -12037,10 +16944,14 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "WORD",
+          "named": true
+        },
+        {
+          "type": "kw_SOURCE_COMPUTER",
           "named": true
         },
         {
@@ -12124,6 +17035,14 @@
         {
           "type": "WORD",
           "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_STATUS",
+          "named": true
         }
       ]
     }
@@ -12134,8 +17053,12 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
+        {
+          "type": "kw_SPECIAL_NAMES",
+          "named": true
+        },
         {
           "type": "special_name",
           "named": true
@@ -12146,6 +17069,7 @@
   {
     "type": "start",
     "named": true,
+    "root": true,
     "fields": {},
     "children": {
       "multiple": true,
@@ -12206,6 +17130,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_KEY",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -12224,9 +17158,13 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
+        {
+          "type": "kw_START",
+          "named": true
+        },
         {
           "type": "start_key",
           "named": true
@@ -12284,6 +17222,30 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_GIVING",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
             "named": true
           },
           {
@@ -12369,6 +17331,30 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
+            "type": "kw_RETURNING",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -12472,6 +17458,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_RUN",
+          "named": true
+        },
+        {
+          "type": "kw_STOP",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -12533,6 +17533,30 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_ADDRESS",
+          "named": true
+        },
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_ENTRY",
+          "named": true
+        },
+        {
+          "type": "kw_LENGTH",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_PROGRAM",
           "named": true
         },
         {
@@ -12604,9 +17628,17 @@
       }
     },
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
+        {
+          "type": "kw_INTO",
+          "named": true
+        },
+        {
+          "type": "kw_STRING",
+          "named": true
+        },
         {
           "type": "with_pointer",
           "named": true
@@ -12680,6 +17712,10 @@
           },
           {
             "type": "h_string",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
             "named": true
           },
           {
@@ -12801,6 +17837,10 @@
             "named": true
           },
           {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -12910,6 +17950,10 @@
         },
         {
           "type": "h_string",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
           "named": true
         },
         {
@@ -13024,6 +18068,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -13116,6 +18180,26 @@
             "named": true
           },
           {
+            "type": "kw_ADDRESS",
+            "named": true
+          },
+          {
+            "type": "kw_ENTRY",
+            "named": true
+          },
+          {
+            "type": "kw_LENGTH",
+            "named": true
+          },
+          {
+            "type": "kw_OF",
+            "named": true
+          },
+          {
+            "type": "kw_PROGRAM",
+            "named": true
+          },
+          {
             "type": "linage_counter",
             "named": true
           },
@@ -13152,7 +18236,7 @@
     },
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "CORRESPONDING",
@@ -13160,6 +18244,18 @@
         },
         {
           "type": "ROUNDED",
+          "named": true
+        },
+        {
+          "type": "kw_FROM",
+          "named": true
+        },
+        {
+          "type": "kw_GIVING",
+          "named": true
+        },
+        {
+          "type": "kw_SUBTRACT",
           "named": true
         }
       ]
@@ -13189,6 +18285,28 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_ARE",
+          "named": true
+        },
+        {
+          "type": "kw_CHARACTERS",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SYMBOLIC",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -13196,8 +18314,8 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
-      "required": false,
+      "multiple": true,
+      "required": true,
       "types": [
         {
           "type": "LEFT",
@@ -13205,6 +18323,14 @@
         },
         {
           "type": "RIGHT",
+          "named": true
+        },
+        {
+          "type": "kw_SYNC",
+          "named": true
+        },
+        {
+          "type": "kw_SYNCHRONIZED",
           "named": true
         }
       ]
@@ -13215,11 +18341,23 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
           "type": "integer",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SIZE",
+          "named": true
+        },
+        {
+          "type": "kw_UNSIGNED",
           "named": true
         }
       ]
@@ -13233,6 +18371,14 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_BY",
+          "named": true
+        },
+        {
+          "type": "kw_DELIMITED",
+          "named": true
+        },
         {
           "type": "unstring_delimited_item",
           "named": true
@@ -13384,6 +18530,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "kw_COUNT",
+          "named": true
+        },
+        {
+          "type": "kw_DELIMITER",
+          "named": true
+        },
+        {
+          "type": "kw_IN",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -13413,6 +18577,14 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_INTO",
+          "named": true
+        },
+        {
+          "type": "kw_UNSTRING",
+          "named": true
+        },
         {
           "type": "unstring_delimited",
           "named": true
@@ -13454,6 +18626,20 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IN",
+          "named": true
+        },
+        {
+          "type": "kw_TALLYING",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -13575,6 +18761,14 @@
         {
           "type": "UNSIGNED_SHORT",
           "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_USAGE",
+          "named": true
         }
       ]
     }
@@ -13606,7 +18800,7 @@
     },
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "ALL",
@@ -13634,6 +18828,50 @@
         },
         {
           "type": "PROCEDURE",
+          "named": true
+        },
+        {
+          "type": "kw_AFTER",
+          "named": true
+        },
+        {
+          "type": "kw_BEFORE",
+          "named": true
+        },
+        {
+          "type": "kw_DEBUGGING",
+          "named": true
+        },
+        {
+          "type": "kw_ERROR",
+          "named": true
+        },
+        {
+          "type": "kw_EXCEPTION",
+          "named": true
+        },
+        {
+          "type": "kw_FOR",
+          "named": true
+        },
+        {
+          "type": "kw_ON",
+          "named": true
+        },
+        {
+          "type": "kw_PROCEDURE",
+          "named": true
+        },
+        {
+          "type": "kw_REPORTING",
+          "named": true
+        },
+        {
+          "type": "kw_STANDARD",
+          "named": true
+        },
+        {
+          "type": "kw_USE",
           "named": true
         },
         {
@@ -13722,6 +18960,38 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_ARE",
+          "named": true
+        },
+        {
+          "type": "kw_FALSE",
+          "named": true
+        },
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_SET",
+          "named": true
+        },
+        {
+          "type": "kw_TO",
+          "named": true
+        },
+        {
+          "type": "kw_VALUE",
+          "named": true
+        },
+        {
+          "type": "kw_VALUES",
+          "named": true
+        },
+        {
+          "type": "kw_WHEN",
+          "named": true
+        },
         {
           "type": "value_item",
           "named": true
@@ -13844,6 +19114,24 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_OF",
+          "named": true
+        },
+        {
+          "type": "kw_VALUE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -13852,7 +19140,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "ANY",
@@ -13869,6 +19157,14 @@
         {
           "type": "expr",
           "named": true
+        },
+        {
+          "type": "kw_ALSO",
+          "named": true
+        },
+        {
+          "type": "kw_WHEN",
+          "named": true
         }
       ]
     }
@@ -13876,7 +19172,17 @@
   {
     "type": "when_other",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_WHEN_OTHER",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "with_accp_attr",
@@ -13971,6 +19277,14 @@
           "named": true
         },
         {
+          "type": "kw_IS",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        },
+        {
           "type": "number",
           "named": true
         },
@@ -14008,6 +19322,10 @@
         {
           "type": "disp_attr",
           "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
         }
       ]
     }
@@ -14015,12 +19333,44 @@
   {
     "type": "with_debugging_mode",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DEBUGGING",
+          "named": true
+        },
+        {
+          "type": "kw_MODE",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "with_dups",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_DUPLICATES",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "with_lock",
@@ -14028,7 +19378,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "IGNORE",
@@ -14045,6 +19395,18 @@
         {
           "type": "WAIT",
           "named": true
+        },
+        {
+          "type": "kw_IGNORING",
+          "named": true
+        },
+        {
+          "type": "kw_LOCK",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
         }
       ]
     }
@@ -14057,6 +19419,14 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "kw_POINTER",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        },
         {
           "type": "qualified_word",
           "named": true
@@ -14078,10 +19448,22 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "data_description",
+          "named": true
+        },
+        {
+          "type": "exec_statement",
+          "named": true
+        },
+        {
+          "type": "kw_SECTION",
+          "named": true
+        },
+        {
+          "type": "kw_WORKING_STORAGE",
           "named": true
         }
       ]
@@ -14090,12 +19472,44 @@
   {
     "type": "write_lock",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LOCK",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "write_no_lock",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_LOCK",
+          "named": true
+        },
+        {
+          "type": "kw_NO",
+          "named": true
+        },
+        {
+          "type": "kw_WITH",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "write_option",
@@ -14123,6 +19537,18 @@
         },
         {
           "type": "ZERO",
+          "named": true
+        },
+        {
+          "type": "kw_ADVANCING",
+          "named": true
+        },
+        {
+          "type": "kw_LINE",
+          "named": true
+        },
+        {
+          "type": "kw_LINES",
           "named": true
         },
         {
@@ -14193,6 +19619,10 @@
             "named": true
           },
           {
+            "type": "kw_FROM",
+            "named": true
+          },
+          {
             "type": "n_string",
             "named": true
           },
@@ -14256,6 +19686,16 @@
           }
         ]
       }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "kw_WRITE",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -14588,6 +20028,18 @@
     "named": true
   },
   {
+    "type": "exec_body",
+    "named": true
+  },
+  {
+    "type": "exec_end",
+    "named": true
+  },
+  {
+    "type": "exec_start",
+    "named": true
+  },
+  {
     "type": "high-VALUE",
     "named": false
   },
@@ -14613,6 +20065,1546 @@
   },
   {
     "type": "integer",
+    "named": true
+  },
+  {
+    "type": "kw_ACCEPT",
+    "named": true
+  },
+  {
+    "type": "kw_ACCESS",
+    "named": true
+  },
+  {
+    "type": "kw_ADD",
+    "named": true
+  },
+  {
+    "type": "kw_ADDRESS",
+    "named": true
+  },
+  {
+    "type": "kw_ADVANCING",
+    "named": true
+  },
+  {
+    "type": "kw_AFTER",
+    "named": true
+  },
+  {
+    "type": "kw_ALL",
+    "named": true
+  },
+  {
+    "type": "kw_ALLOCATE",
+    "named": true
+  },
+  {
+    "type": "kw_ALPHABET",
+    "named": true
+  },
+  {
+    "type": "kw_ALPHABETIC",
+    "named": true
+  },
+  {
+    "type": "kw_ALPHABETIC_LOWER",
+    "named": true
+  },
+  {
+    "type": "kw_ALPHABETIC_UPPER",
+    "named": true
+  },
+  {
+    "type": "kw_ALPHANUMERIC",
+    "named": true
+  },
+  {
+    "type": "kw_ALPHANUMERIC_EDITED",
+    "named": true
+  },
+  {
+    "type": "kw_ALSO",
+    "named": true
+  },
+  {
+    "type": "kw_ALTER",
+    "named": true
+  },
+  {
+    "type": "kw_ALTERNATE",
+    "named": true
+  },
+  {
+    "type": "kw_AND",
+    "named": true
+  },
+  {
+    "type": "kw_ANY",
+    "named": true
+  },
+  {
+    "type": "kw_APPLY",
+    "named": true
+  },
+  {
+    "type": "kw_ARE",
+    "named": true
+  },
+  {
+    "type": "kw_AREA",
+    "named": true
+  },
+  {
+    "type": "kw_AREAS",
+    "named": true
+  },
+  {
+    "type": "kw_ARGUMENT_NUMBER",
+    "named": true
+  },
+  {
+    "type": "kw_ARGUMENT_VALUE",
+    "named": true
+  },
+  {
+    "type": "kw_AS",
+    "named": true
+  },
+  {
+    "type": "kw_ASCENDING",
+    "named": true
+  },
+  {
+    "type": "kw_ASSIGN",
+    "named": true
+  },
+  {
+    "type": "kw_AT",
+    "named": true
+  },
+  {
+    "type": "kw_AUTHOR",
+    "named": true
+  },
+  {
+    "type": "kw_AUTO",
+    "named": true
+  },
+  {
+    "type": "kw_AUTOMATIC",
+    "named": true
+  },
+  {
+    "type": "kw_BACKGROUND_COLOR",
+    "named": true
+  },
+  {
+    "type": "kw_BASED",
+    "named": true
+  },
+  {
+    "type": "kw_BEFORE",
+    "named": true
+  },
+  {
+    "type": "kw_BELL",
+    "named": true
+  },
+  {
+    "type": "kw_BINARY",
+    "named": true
+  },
+  {
+    "type": "kw_BINARY_CHAR",
+    "named": true
+  },
+  {
+    "type": "kw_BINARY_C_LONG",
+    "named": true
+  },
+  {
+    "type": "kw_BINARY_DOUBLE",
+    "named": true
+  },
+  {
+    "type": "kw_BINARY_LONG",
+    "named": true
+  },
+  {
+    "type": "kw_BINARY_SHORT",
+    "named": true
+  },
+  {
+    "type": "kw_BLANK",
+    "named": true
+  },
+  {
+    "type": "kw_BLANK_LINE",
+    "named": true
+  },
+  {
+    "type": "kw_BLANK_SCREEN",
+    "named": true
+  },
+  {
+    "type": "kw_BLINK",
+    "named": true
+  },
+  {
+    "type": "kw_BLOCK",
+    "named": true
+  },
+  {
+    "type": "kw_BOTTOM",
+    "named": true
+  },
+  {
+    "type": "kw_BY",
+    "named": true
+  },
+  {
+    "type": "kw_BYTE_LENGTH",
+    "named": true
+  },
+  {
+    "type": "kw_CALL",
+    "named": true
+  },
+  {
+    "type": "kw_CANCEL",
+    "named": true
+  },
+  {
+    "type": "kw_CHAINING",
+    "named": true
+  },
+  {
+    "type": "kw_CHARACTER",
+    "named": true
+  },
+  {
+    "type": "kw_CHARACTERS",
+    "named": true
+  },
+  {
+    "type": "kw_CLASS",
+    "named": true
+  },
+  {
+    "type": "kw_CLASS_NAME",
+    "named": true
+  },
+  {
+    "type": "kw_CLOSE",
+    "named": true
+  },
+  {
+    "type": "kw_CLOSE_NOFEED",
+    "named": true
+  },
+  {
+    "type": "kw_CODE_SET",
+    "named": true
+  },
+  {
+    "type": "kw_COLLATING",
+    "named": true
+  },
+  {
+    "type": "kw_COLUMN",
+    "named": true
+  },
+  {
+    "type": "kw_COLUMNS",
+    "named": true
+  },
+  {
+    "type": "kw_COMMA",
+    "named": true
+  },
+  {
+    "type": "kw_COMMAND_LINE",
+    "named": true
+  },
+  {
+    "type": "kw_COMMITMENT_CONTROL",
+    "named": true
+  },
+  {
+    "type": "kw_COMMON",
+    "named": true
+  },
+  {
+    "type": "kw_COMP",
+    "named": true
+  },
+  {
+    "type": "kw_COMPUTATIONAL",
+    "named": true
+  },
+  {
+    "type": "kw_COMPUTE",
+    "named": true
+  },
+  {
+    "type": "kw_COMP_1",
+    "named": true
+  },
+  {
+    "type": "kw_COMP_2",
+    "named": true
+  },
+  {
+    "type": "kw_COMP_3",
+    "named": true
+  },
+  {
+    "type": "kw_COMP_4",
+    "named": true
+  },
+  {
+    "type": "kw_COMP_5",
+    "named": true
+  },
+  {
+    "type": "kw_COMP_X",
+    "named": true
+  },
+  {
+    "type": "kw_CONCATENATE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_CONFIGURATION",
+    "named": true
+  },
+  {
+    "type": "kw_CONSTANT",
+    "named": true
+  },
+  {
+    "type": "kw_CONTAINS",
+    "named": true
+  },
+  {
+    "type": "kw_CONTENT",
+    "named": true
+  },
+  {
+    "type": "kw_CONTINUE",
+    "named": true
+  },
+  {
+    "type": "kw_CONTROL",
+    "named": true
+  },
+  {
+    "type": "kw_CONVERTING",
+    "named": true
+  },
+  {
+    "type": "kw_COPY",
+    "named": true
+  },
+  {
+    "type": "kw_CORE_INDEX",
+    "named": true
+  },
+  {
+    "type": "kw_CORRESPONDING",
+    "named": true
+  },
+  {
+    "type": "kw_COUNT",
+    "named": true
+  },
+  {
+    "type": "kw_CRT",
+    "named": true
+  },
+  {
+    "type": "kw_CURRENCY",
+    "named": true
+  },
+  {
+    "type": "kw_CURRENT_DATE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_CURSOR",
+    "named": true
+  },
+  {
+    "type": "kw_CYCLE",
+    "named": true
+  },
+  {
+    "type": "kw_CYL_OVERFLOW",
+    "named": true
+  },
+  {
+    "type": "kw_DATA",
+    "named": true
+  },
+  {
+    "type": "kw_DATE",
+    "named": true
+  },
+  {
+    "type": "kw_DATE_COMPILED",
+    "named": true
+  },
+  {
+    "type": "kw_DATE_WRITTEN",
+    "named": true
+  },
+  {
+    "type": "kw_DAY",
+    "named": true
+  },
+  {
+    "type": "kw_DAY_OF_WEEK",
+    "named": true
+  },
+  {
+    "type": "kw_DEBUGGING",
+    "named": true
+  },
+  {
+    "type": "kw_DECIMAL_POINT",
+    "named": true
+  },
+  {
+    "type": "kw_DECLARATIVES",
+    "named": true
+  },
+  {
+    "type": "kw_DEFAULT",
+    "named": true
+  },
+  {
+    "type": "kw_DELETE",
+    "named": true
+  },
+  {
+    "type": "kw_DELIMITED",
+    "named": true
+  },
+  {
+    "type": "kw_DELIMITER",
+    "named": true
+  },
+  {
+    "type": "kw_DEPENDING",
+    "named": true
+  },
+  {
+    "type": "kw_DESCENDING",
+    "named": true
+  },
+  {
+    "type": "kw_DISK",
+    "named": true
+  },
+  {
+    "type": "kw_DISPLAY",
+    "named": true
+  },
+  {
+    "type": "kw_DIVIDE",
+    "named": true
+  },
+  {
+    "type": "kw_DIVISION",
+    "named": true
+  },
+  {
+    "type": "kw_DOWN",
+    "named": true
+  },
+  {
+    "type": "kw_DUPLICATES",
+    "named": true
+  },
+  {
+    "type": "kw_DYNAMIC",
+    "named": true
+  },
+  {
+    "type": "kw_EBCDIC",
+    "named": true
+  },
+  {
+    "type": "kw_ELSE",
+    "named": true
+  },
+  {
+    "type": "kw_END",
+    "named": true
+  },
+  {
+    "type": "kw_END_ACCEPT",
+    "named": true
+  },
+  {
+    "type": "kw_END_ADD",
+    "named": true
+  },
+  {
+    "type": "kw_END_CALL",
+    "named": true
+  },
+  {
+    "type": "kw_END_COMPUTE",
+    "named": true
+  },
+  {
+    "type": "kw_END_DELETE",
+    "named": true
+  },
+  {
+    "type": "kw_END_DISPLAY",
+    "named": true
+  },
+  {
+    "type": "kw_END_DIVIDE",
+    "named": true
+  },
+  {
+    "type": "kw_END_EVALUATE",
+    "named": true
+  },
+  {
+    "type": "kw_END_IF",
+    "named": true
+  },
+  {
+    "type": "kw_END_MULTIPLY",
+    "named": true
+  },
+  {
+    "type": "kw_END_OF_PAGE",
+    "named": true
+  },
+  {
+    "type": "kw_END_PERFORM",
+    "named": true
+  },
+  {
+    "type": "kw_END_PROGRAM",
+    "named": true
+  },
+  {
+    "type": "kw_END_READ",
+    "named": true
+  },
+  {
+    "type": "kw_END_RETURN",
+    "named": true
+  },
+  {
+    "type": "kw_END_REWRITE",
+    "named": true
+  },
+  {
+    "type": "kw_END_SEARCH",
+    "named": true
+  },
+  {
+    "type": "kw_END_START",
+    "named": true
+  },
+  {
+    "type": "kw_END_STRING",
+    "named": true
+  },
+  {
+    "type": "kw_END_SUBTRACT",
+    "named": true
+  },
+  {
+    "type": "kw_END_UNSTRING",
+    "named": true
+  },
+  {
+    "type": "kw_END_WRITE",
+    "named": true
+  },
+  {
+    "type": "kw_ENTRY",
+    "named": true
+  },
+  {
+    "type": "kw_ENVIRONMENT",
+    "named": true
+  },
+  {
+    "type": "kw_ENVIRONMENT_NAME",
+    "named": true
+  },
+  {
+    "type": "kw_ENVIRONMENT_VALUE",
+    "named": true
+  },
+  {
+    "type": "kw_EOL",
+    "named": true
+  },
+  {
+    "type": "kw_EOS",
+    "named": true
+  },
+  {
+    "type": "kw_EQUAL",
+    "named": true
+  },
+  {
+    "type": "kw_ERASE",
+    "named": true
+  },
+  {
+    "type": "kw_ERROR",
+    "named": true
+  },
+  {
+    "type": "kw_ESCAPE",
+    "named": true
+  },
+  {
+    "type": "kw_EVALUATE",
+    "named": true
+  },
+  {
+    "type": "kw_EVENT_STATUS",
+    "named": true
+  },
+  {
+    "type": "kw_EXCEPTION",
+    "named": true
+  },
+  {
+    "type": "kw_EXCLUSIVE",
+    "named": true
+  },
+  {
+    "type": "kw_EXIT",
+    "named": true
+  },
+  {
+    "type": "kw_EXTEND",
+    "named": true
+  },
+  {
+    "type": "kw_EXTERNAL",
+    "named": true
+  },
+  {
+    "type": "kw_FALSE",
+    "named": true
+  },
+  {
+    "type": "kw_FD",
+    "named": true
+  },
+  {
+    "type": "kw_FILE",
+    "named": true
+  },
+  {
+    "type": "kw_FILE_CONTROL",
+    "named": true
+  },
+  {
+    "type": "kw_FILE_ID",
+    "named": true
+  },
+  {
+    "type": "kw_FILLER",
+    "named": true
+  },
+  {
+    "type": "kw_FIRST",
+    "named": true
+  },
+  {
+    "type": "kw_FOOTING",
+    "named": true
+  },
+  {
+    "type": "kw_FOR",
+    "named": true
+  },
+  {
+    "type": "kw_FOREGROUND_COLOR",
+    "named": true
+  },
+  {
+    "type": "kw_FOREVER",
+    "named": true
+  },
+  {
+    "type": "kw_FORMS_OVERLAY",
+    "named": true
+  },
+  {
+    "type": "kw_FROM",
+    "named": true
+  },
+  {
+    "type": "kw_FULL",
+    "named": true
+  },
+  {
+    "type": "kw_FUNCTION",
+    "named": true
+  },
+  {
+    "type": "kw_GIVING",
+    "named": true
+  },
+  {
+    "type": "kw_GLOBAL",
+    "named": true
+  },
+  {
+    "type": "kw_GO",
+    "named": true
+  },
+  {
+    "type": "kw_GOBACK",
+    "named": true
+  },
+  {
+    "type": "kw_GREATER",
+    "named": true
+  },
+  {
+    "type": "kw_HIGHLIGHT",
+    "named": true
+  },
+  {
+    "type": "kw_IDENTIFICATION",
+    "named": true
+  },
+  {
+    "type": "kw_IF",
+    "named": true
+  },
+  {
+    "type": "kw_IGNORE",
+    "named": true
+  },
+  {
+    "type": "kw_IGNORING",
+    "named": true
+  },
+  {
+    "type": "kw_IN",
+    "named": true
+  },
+  {
+    "type": "kw_INDEX",
+    "named": true
+  },
+  {
+    "type": "kw_INDEXED",
+    "named": true
+  },
+  {
+    "type": "kw_INITIAL",
+    "named": true
+  },
+  {
+    "type": "kw_INITIALIZE",
+    "named": true
+  },
+  {
+    "type": "kw_INITIALIZED",
+    "named": true
+  },
+  {
+    "type": "kw_INPUT",
+    "named": true
+  },
+  {
+    "type": "kw_INPUT_OUTPUT",
+    "named": true
+  },
+  {
+    "type": "kw_INSPECT",
+    "named": true
+  },
+  {
+    "type": "kw_INSTALLATION",
+    "named": true
+  },
+  {
+    "type": "kw_INTO",
+    "named": true
+  },
+  {
+    "type": "kw_INTRINSIC",
+    "named": true
+  },
+  {
+    "type": "kw_INVALID",
+    "named": true
+  },
+  {
+    "type": "kw_IS",
+    "named": true
+  },
+  {
+    "type": "kw_I_O",
+    "named": true
+  },
+  {
+    "type": "kw_I_O_CONTROL",
+    "named": true
+  },
+  {
+    "type": "kw_JUST",
+    "named": true
+  },
+  {
+    "type": "kw_JUSTIFIED",
+    "named": true
+  },
+  {
+    "type": "kw_KEY",
+    "named": true
+  },
+  {
+    "type": "kw_LABEL",
+    "named": true
+  },
+  {
+    "type": "kw_LEADING",
+    "named": true
+  },
+  {
+    "type": "kw_LEFT",
+    "named": true
+  },
+  {
+    "type": "kw_LENGTH",
+    "named": true
+  },
+  {
+    "type": "kw_LESS",
+    "named": true
+  },
+  {
+    "type": "kw_LINAGE",
+    "named": true
+  },
+  {
+    "type": "kw_LINAGE_COUNTER",
+    "named": true
+  },
+  {
+    "type": "kw_LINE",
+    "named": true
+  },
+  {
+    "type": "kw_LINES",
+    "named": true
+  },
+  {
+    "type": "kw_LINKAGE",
+    "named": true
+  },
+  {
+    "type": "kw_LOCALE",
+    "named": true
+  },
+  {
+    "type": "kw_LOCALE_DT_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_LOCAL_STORAGE",
+    "named": true
+  },
+  {
+    "type": "kw_LOCK",
+    "named": true
+  },
+  {
+    "type": "kw_LOWER_CASE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_LOWLIGHT",
+    "named": true
+  },
+  {
+    "type": "kw_MANUAL",
+    "named": true
+  },
+  {
+    "type": "kw_MEMORY",
+    "named": true
+  },
+  {
+    "type": "kw_MERGE",
+    "named": true
+  },
+  {
+    "type": "kw_MNEMONIC_NAME",
+    "named": true
+  },
+  {
+    "type": "kw_MODE",
+    "named": true
+  },
+  {
+    "type": "kw_MOVE",
+    "named": true
+  },
+  {
+    "type": "kw_MULTIPLE",
+    "named": true
+  },
+  {
+    "type": "kw_MULTIPLY",
+    "named": true
+  },
+  {
+    "type": "kw_NATIONAL",
+    "named": true
+  },
+  {
+    "type": "kw_NATIONAL_EDITED",
+    "named": true
+  },
+  {
+    "type": "kw_NATIVE",
+    "named": true
+  },
+  {
+    "type": "kw_NEGATIVE",
+    "named": true
+  },
+  {
+    "type": "kw_NEXT",
+    "named": true
+  },
+  {
+    "type": "kw_NO",
+    "named": true
+  },
+  {
+    "type": "kw_NOMINAL",
+    "named": true
+  },
+  {
+    "type": "kw_NOT",
+    "named": true
+  },
+  {
+    "type": "kw_NUMERIC",
+    "named": true
+  },
+  {
+    "type": "kw_NUMERIC_EDITED",
+    "named": true
+  },
+  {
+    "type": "kw_NUMVALC_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_OBJECT_COMPUTER",
+    "named": true
+  },
+  {
+    "type": "kw_OCCURS",
+    "named": true
+  },
+  {
+    "type": "kw_OF",
+    "named": true
+  },
+  {
+    "type": "kw_OFF",
+    "named": true
+  },
+  {
+    "type": "kw_OMITTED",
+    "named": true
+  },
+  {
+    "type": "kw_ON",
+    "named": true
+  },
+  {
+    "type": "kw_ONLY",
+    "named": true
+  },
+  {
+    "type": "kw_OPEN",
+    "named": true
+  },
+  {
+    "type": "kw_OPTIONAL",
+    "named": true
+  },
+  {
+    "type": "kw_OR",
+    "named": true
+  },
+  {
+    "type": "kw_ORDER",
+    "named": true
+  },
+  {
+    "type": "kw_ORGANIZATION",
+    "named": true
+  },
+  {
+    "type": "kw_OTHER",
+    "named": true
+  },
+  {
+    "type": "kw_OUTPUT",
+    "named": true
+  },
+  {
+    "type": "kw_OVERFLOW",
+    "named": true
+  },
+  {
+    "type": "kw_OVERLINE",
+    "named": true
+  },
+  {
+    "type": "kw_PACKED_DECIMAL",
+    "named": true
+  },
+  {
+    "type": "kw_PADDING",
+    "named": true
+  },
+  {
+    "type": "kw_PAGE",
+    "named": true
+  },
+  {
+    "type": "kw_PARAGRAPH",
+    "named": true
+  },
+  {
+    "type": "kw_PERFORM",
+    "named": true
+  },
+  {
+    "type": "kw_PIC",
+    "named": true
+  },
+  {
+    "type": "kw_PICTURE",
+    "named": true
+  },
+  {
+    "type": "kw_POINTER",
+    "named": true
+  },
+  {
+    "type": "kw_POSITION",
+    "named": true
+  },
+  {
+    "type": "kw_POSITIVE",
+    "named": true
+  },
+  {
+    "type": "kw_PREVIOUS",
+    "named": true
+  },
+  {
+    "type": "kw_PRINTER",
+    "named": true
+  },
+  {
+    "type": "kw_PROCEDURE",
+    "named": true
+  },
+  {
+    "type": "kw_PROCEED",
+    "named": true
+  },
+  {
+    "type": "kw_PROGRAM",
+    "named": true
+  },
+  {
+    "type": "kw_PROGRAM_ID",
+    "named": true
+  },
+  {
+    "type": "kw_PROGRAM_POINTER",
+    "named": true
+  },
+  {
+    "type": "kw_PROMPT",
+    "named": true
+  },
+  {
+    "type": "kw_RANDOM",
+    "named": true
+  },
+  {
+    "type": "kw_READ",
+    "named": true
+  },
+  {
+    "type": "kw_RECORD",
+    "named": true
+  },
+  {
+    "type": "kw_RECORDING",
+    "named": true
+  },
+  {
+    "type": "kw_RECORDS",
+    "named": true
+  },
+  {
+    "type": "kw_REDEFINES",
+    "named": true
+  },
+  {
+    "type": "kw_REEL",
+    "named": true
+  },
+  {
+    "type": "kw_REFERENCE",
+    "named": true
+  },
+  {
+    "type": "kw_RELATIVE",
+    "named": true
+  },
+  {
+    "type": "kw_RELEASE",
+    "named": true
+  },
+  {
+    "type": "kw_REMAINDER",
+    "named": true
+  },
+  {
+    "type": "kw_REMOVAL",
+    "named": true
+  },
+  {
+    "type": "kw_RENAMES",
+    "named": true
+  },
+  {
+    "type": "kw_REPLACING",
+    "named": true
+  },
+  {
+    "type": "kw_REPORT",
+    "named": true
+  },
+  {
+    "type": "kw_REPORTING",
+    "named": true
+  },
+  {
+    "type": "kw_REPORTS",
+    "named": true
+  },
+  {
+    "type": "kw_REPOSITORY",
+    "named": true
+  },
+  {
+    "type": "kw_REQUIRED",
+    "named": true
+  },
+  {
+    "type": "kw_RESERVE",
+    "named": true
+  },
+  {
+    "type": "kw_RETURN",
+    "named": true
+  },
+  {
+    "type": "kw_RETURNING",
+    "named": true
+  },
+  {
+    "type": "kw_REVERSE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_REVERSE_VIDEO",
+    "named": true
+  },
+  {
+    "type": "kw_REWIND",
+    "named": true
+  },
+  {
+    "type": "kw_REWRITE",
+    "named": true
+  },
+  {
+    "type": "kw_RIGHT",
+    "named": true
+  },
+  {
+    "type": "kw_ROUNDED",
+    "named": true
+  },
+  {
+    "type": "kw_RUN",
+    "named": true
+  },
+  {
+    "type": "kw_SAME",
+    "named": true
+  },
+  {
+    "type": "kw_SCREEN",
+    "named": true
+  },
+  {
+    "type": "kw_SCROLL",
+    "named": true
+  },
+  {
+    "type": "kw_SD",
+    "named": true
+  },
+  {
+    "type": "kw_SEARCH",
+    "named": true
+  },
+  {
+    "type": "kw_SECTION",
+    "named": true
+  },
+  {
+    "type": "kw_SECURITY",
+    "named": true
+  },
+  {
+    "type": "kw_SEGMENT_LIMIT",
+    "named": true
+  },
+  {
+    "type": "kw_SELECT",
+    "named": true
+  },
+  {
+    "type": "kw_SENTENCE",
+    "named": true
+  },
+  {
+    "type": "kw_SEPARATE",
+    "named": true
+  },
+  {
+    "type": "kw_SEQUENCE",
+    "named": true
+  },
+  {
+    "type": "kw_SEQUENTIAL",
+    "named": true
+  },
+  {
+    "type": "kw_SET",
+    "named": true
+  },
+  {
+    "type": "kw_SHARING",
+    "named": true
+  },
+  {
+    "type": "kw_SIGN",
+    "named": true
+  },
+  {
+    "type": "kw_SIGNED",
+    "named": true
+  },
+  {
+    "type": "kw_SIGNED_INT",
+    "named": true
+  },
+  {
+    "type": "kw_SIGNED_LONG",
+    "named": true
+  },
+  {
+    "type": "kw_SIGNED_SHORT",
+    "named": true
+  },
+  {
+    "type": "kw_SIZE",
+    "named": true
+  },
+  {
+    "type": "kw_SORT",
+    "named": true
+  },
+  {
+    "type": "kw_SORT_MERGE",
+    "named": true
+  },
+  {
+    "type": "kw_SOURCE",
+    "named": true
+  },
+  {
+    "type": "kw_SOURCE_COMPUTER",
+    "named": true
+  },
+  {
+    "type": "kw_SPECIAL_NAMES",
+    "named": true
+  },
+  {
+    "type": "kw_STANDARD",
+    "named": true
+  },
+  {
+    "type": "kw_STANDARD_1",
+    "named": true
+  },
+  {
+    "type": "kw_STANDARD_2",
+    "named": true
+  },
+  {
+    "type": "kw_START",
+    "named": true
+  },
+  {
+    "type": "kw_STATUS",
+    "named": true
+  },
+  {
+    "type": "kw_STOP",
+    "named": true
+  },
+  {
+    "type": "kw_STRING",
+    "named": true
+  },
+  {
+    "type": "kw_SUBSTITUTE_CASE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_SUBSTITUTE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_SUBTRACT",
+    "named": true
+  },
+  {
+    "type": "kw_SUPPRESS",
+    "named": true
+  },
+  {
+    "type": "kw_SYMBOLIC",
+    "named": true
+  },
+  {
+    "type": "kw_SYNC",
+    "named": true
+  },
+  {
+    "type": "kw_SYNCHRONIZED",
+    "named": true
+  },
+  {
+    "type": "kw_TALLYING",
+    "named": true
+  },
+  {
+    "type": "kw_TAPE",
+    "named": true
+  },
+  {
+    "type": "kw_TEST",
+    "named": true
+  },
+  {
+    "type": "kw_THAN",
+    "named": true
+  },
+  {
+    "type": "kw_THEN",
+    "named": true
+  },
+  {
+    "type": "kw_TIME",
+    "named": true
+  },
+  {
+    "type": "kw_TIMES",
+    "named": true
+  },
+  {
+    "type": "kw_TO",
+    "named": true
+  },
+  {
+    "type": "kw_TOP",
+    "named": true
+  },
+  {
+    "type": "kw_TRACKS",
+    "named": true
+  },
+  {
+    "type": "kw_TRAILING",
+    "named": true
+  },
+  {
+    "type": "kw_TRIM_FUNCTION",
+    "named": true
+  },
+  {
+    "type": "kw_TRUE",
+    "named": true
+  },
+  {
+    "type": "kw_UNDERLINE",
+    "named": true
+  },
+  {
+    "type": "kw_UNIT",
+    "named": true
+  },
+  {
+    "type": "kw_UNSIGNED",
+    "named": true
+  },
+  {
+    "type": "kw_UNSIGNED_INT",
+    "named": true
+  },
+  {
+    "type": "kw_UNSIGNED_LONG",
+    "named": true
+  },
+  {
+    "type": "kw_UNSIGNED_SHORT",
+    "named": true
+  },
+  {
+    "type": "kw_UNSTRING",
+    "named": true
+  },
+  {
+    "type": "kw_UNTIL",
+    "named": true
+  },
+  {
+    "type": "kw_UP",
+    "named": true
+  },
+  {
+    "type": "kw_UPDATE",
+    "named": true
+  },
+  {
+    "type": "kw_UPON",
+    "named": true
+  },
+  {
+    "type": "kw_UPON_ARGUMENT_NUMBER",
+    "named": true
+  },
+  {
+    "type": "kw_UPON_COMMAND_LINE",
+    "named": true
+  },
+  {
+    "type": "kw_UPON_ENVIRONMENT_NAME",
+    "named": true
+  },
+  {
+    "type": "kw_UPON_ENVIRONMENT_VALUE",
+    "named": true
+  },
+  {
+    "type": "kw_UPPER_CASE_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_USAGE",
+    "named": true
+  },
+  {
+    "type": "kw_USE",
+    "named": true
+  },
+  {
+    "type": "kw_USING",
+    "named": true
+  },
+  {
+    "type": "kw_VALUE",
+    "named": true
+  },
+  {
+    "type": "kw_VALUES",
+    "named": true
+  },
+  {
+    "type": "kw_VARYING",
+    "named": true
+  },
+  {
+    "type": "kw_WAIT",
+    "named": true
+  },
+  {
+    "type": "kw_WHEN",
+    "named": true
+  },
+  {
+    "type": "kw_WHEN_COMPILED_FUNC",
+    "named": true
+  },
+  {
+    "type": "kw_WHEN_OTHER",
+    "named": true
+  },
+  {
+    "type": "kw_WITH",
+    "named": true
+  },
+  {
+    "type": "kw_WORDS",
+    "named": true
+  },
+  {
+    "type": "kw_WORKING_STORAGE",
+    "named": true
+  },
+  {
+    "type": "kw_WRITE",
+    "named": true
+  },
+  {
+    "type": "kw_YYYYDDD",
+    "named": true
+  },
+  {
+    "type": "kw_YYYYMMDD",
     "named": true
   },
   {

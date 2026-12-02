@@ -8,6 +8,7 @@ enum TokenType {
     LINE_COMMENT,
     COMMENT_ENTRY,
     multiline_string,
+    EXEC_BODY,
 };
 
 void *tree_sitter_COBOL_external_scanner_create() {
@@ -88,10 +89,55 @@ static bool start_with_word( TSLexer *lexer, char *words[], int number_of_words)
     return false;
 }
 
+
+// Consume everything up to (not including) a case-insensitive END-EXEC that
+// is preceded by white space. Returns false for an empty body.
+static bool scan_exec_body(TSLexer *lexer) {
+    static const char target[] = "end-exec";
+    bool prev_ws = true;
+    bool consumed = false;
+
+    while(lexer->lookahead != 0) {
+        if(prev_ws && (lexer->lookahead == 'e' || lexer->lookahead == 'E')) {
+            lexer->mark_end(lexer);
+            int i = 0;
+            while(target[i] != 0 && lexer->lookahead != 0 &&
+                  (int)towlower(lexer->lookahead) == target[i]) {
+                lexer->advance(lexer, false);
+                ++i;
+            }
+            if(target[i] == 0) {
+                // Token ends at the position marked before END-EXEC.
+                lexer->result_symbol = EXEC_BODY;
+                return consumed;
+            }
+            consumed = true;
+            prev_ws = false;
+            lexer->mark_end(lexer);
+            continue;
+        }
+        prev_ws = iswspace(lexer->lookahead);
+        lexer->advance(lexer, false);
+        lexer->mark_end(lexer);
+        consumed = true;
+    }
+
+    // End of file without END-EXEC: take the rest as the body.
+    lexer->mark_end(lexer);
+    lexer->result_symbol = EXEC_BODY;
+    return consumed;
+}
+
 bool tree_sitter_COBOL_external_scanner_scan(void *payload, TSLexer *lexer,
                                             const bool *valid_symbols) {
     if(lexer->lookahead == 0) {
         return false;
+    }
+
+    // COMMENT_ENTRY is only valid during error recovery or after specific
+    // identification paragraphs, never right after EXEC SQL.
+    if(valid_symbols[EXEC_BODY] && !valid_symbols[COMMENT_ENTRY]) {
+        return scan_exec_body(lexer);
     }
 
     if(valid_symbols[WHITE_SPACES]) {
